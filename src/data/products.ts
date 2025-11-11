@@ -1,0 +1,158 @@
+/**
+ * Dados dos produtos Kitlar
+ * Todos os produtos estão configurados sem imagens por padrão
+ */
+
+export interface Product {
+  id: number;
+  name: string;
+  price: number;
+  originalPrice: number | null;
+  rating: number;
+  reviews: number;
+  badge: string | null;
+  category: string;
+  image: string | null;
+  description?: string;
+}
+
+export const productNames: string[] = [
+  'ÁGUA SANITÁRIA 5L',
+  'ALCOOL LIQUIDO 46 1L',
+  'ÁLCOOL PERFUMADO KITLAR INTENSO 2 LITROS',
+  'ÁLCOOL PERFUMADO KITLAR INTENSO 5 LITROS',
+  'ALCOOL PERFUMADO KITLAR DOVAR 2L',
+  'ALVEJANTE COLOR PLUS 5L',
+  'AMACIANTE DE ROUPAS KITLAR VINAGROW 5L',
+  'AMACIANTE DE ROUPAS KITLAR VINAGROW 2L',
+  'AMACIANTE CONC. KITLAR DUNAS BLUE 1 LITROS',
+  'AMACIANTE DE ROUPAS KITLAR SOFT 2 LITROS',
+  'AMACIANTE DE ROUPAS KITLAR SOFT 5 LITROS',
+  'APLICADOR GEL SANITÁRIO',
+  'ATIVADO LS 5L (LIMPA PEDRA)',
+  'BICARBONATO 1K',
+  'CERA ACRÍLICA PREMIUM 2L',
+  'CLAREADOR DE PISO 2L',
+  'CLAREADOR DE PISO 5L',
+  'DETERGENTE CLORADO ( CLORO GEL 2L )',
+  'DETERGENTE CLORADO ( CLORO GEL 5 LITROS )',
+  'CLORO LIQUIDO KITLAR 5 LITROS',
+  'DESENGORDURANTE KITLAR MAX 2 LITROS',
+  'DESENGORDURANTE KITLAR MAX 5 LITROS',
+  'DESINCRUSTANTE ÁCIDO DESENCRUSH KITLAR 2L',
+  'DESINFETANTE KITLAR ALGAS MARINHAS 5L',
+  'DESINFETANTE KITLAR FLORALIS 5L',
+  'DET. AUTOMOTIVO COM CERA TEFLON KITCAR 2 LITROS',
+  'DIFUSOR CHÁ BRANCO',
+  'DIFUSOR ALGODÃO',
+  'DIFUSOR LAVANDA',
+  'DIFUSOR MORANGO',
+  'DIFUSOR ORQUÍDEA',
+  'LAVA LOUÇAS KITLAR MAÇA 2 LITROS',
+  'LAVA LOUÇAS KITLAR MAÇA 5 LITROS',
+  'LAVA LOUÇAS KITLAR NEUTRO 2 LITROS',
+  'LAVA LOUÇAS NEUTRO KITLAR 5 LITROS',
+  'LAVA ROUPAS VINAGLOW 5L',
+  'LAVA ROUPAS VINAGLOW 2L',
+  'LAVA ROUPAS BABY 1L',
+  'LAVA ROUPAS COCO 5L',
+  'LAVA ROUPAS KITLAR MAX PROTECT 5 LITROS',
+  'LAVA ROUPAS KITLAR MAX PROTECT 2 LITROS',
+  'LAVA ROUPAS KITLAR SUPER AÇÃO 5 LITROS',
+  'LAVA ROUPAS SUPER CONCENTRADO 1L',
+  'LIMPA ALUMINIO BRILAR 2 LITROS',
+  'LIMPA AZULEJO',
+  'LIMPA PISO FLORAGEL ROXO 5L',
+  'LIMPA PISO GEL CÂNFORADO 2L',
+  'LIMPA PISO GEL PINHO MAX 2L',
+  'LIMPA PISO GEL PINHO MAX 5L',
+  'LIMPA PISO KITLAR BRILHO MAX 5 LITROS',
+  'LIMPA PISO KITLAR BRILHO MAX 2 LITROS',
+  'LIMPA PISO PORCELANATO 2 LITROS',
+  'LIMPA VIDROS KITLAR 2 LITROS',
+  'LIMPADOR PERFUMADO C/ QUEROSENE FLOWERS KITLAR 1 LITROS',
+  'LIMPADOR PERFUMADO FLOWERS 2L',
+  'LIMPADOR PERFUMADO FLOWERS 5L',
+  'LIMPADOR PERFUMADO KITLAR ALGAS MARINHAS 5L LITROS',
+  'LIMPADOR PERFUMADO KITLAR FLORALIS 2 LITROS',
+  'LIMPADOR PERFUMADO KITLAR FLORALIS 5 LITROS',
+  'LIMPADOR PERFUMADO CHÁ BRANCO 5L',
+  'LIMPADOR PERFUMADO CHÁ BRANCO 2L',
+  'LIMPADOR PERFUMADO KITLAR LAVANDA 5 LITROS',
+  'LUSTRA MÓVEIS KITLAR LAVANDA 500 ML',
+  'MAGIC FLOTADOR 1L',
+  'MEGA Z 1L',
+  'MULTI USO COM QUEROSENE KITLAR FUSION 2 LITROS',
+  'MULTI USO KITLAR FLOTADOR 2 LITROS',
+  'MULTI USO KITLAR FLOTADOR 5 LITROS',
+  'NEUTRA ODOR 2L',
+  'ODORIZANTE ALGODÃO',
+  'ODORIZANTE FLOR DE CEREJEIRA',
+  'ODORIZANTE CHÁ BRANCO',
+  'ODORIZANTE LAVANDA',
+  'PANO DE CHÃO EXTRA',
+  'PASTA DE BRILHO 500G',
+  'PURIFIKÕ',
+  'QUEROSENE PERFUMADO KITLAR LAVANDA 1 LITRO',
+  'QUEROSENE PERFUMADO KITLAR LAVANDA 500ML',
+  'REMOVEDOR MULT USO 7 EM 1 KITLAR 1 LITROS',
+  'REMOVEDOR REMOVE FÁCIL KITLAR 2 LITROS',
+  'REMOVEDOR REMOVE FÁCIL KITLAR 5 LITROS',
+  'REMOVEDOR SUPER PINK KITLAR 2 LITROS',
+  'RODO',
+  'SAMIX LS SANTANA SOLOPAN 5L',
+  'SABÃO COM QUEROSENE KITLAR 2 LITROS',
+  'SABÃO COM QUEROSENE KITLAR 5 LITROS',
+  'SABONETE LIQUIDO  CHÁ BRANCO 500ML',
+  'SABONETE LIQ. FRUTOTERAPIA 2 LITROS',
+  'SABONETE LIQ. PER. KITLAR CREAMY SUAVE 2 LITROS',
+  'SACO DE LIXO 15L',
+  'SACO DE LIXO 50L',
+  'SACO DE LIXO 60L',
+  'SACO DE LIXO 30L',
+  'SAPONÁCEO CREMOSO KITLAR 500 ML',
+  'SODA 1L',
+  'PANO MICRO FIBRA',
+  'TIRA MANCHAS KITLAR PODER O2 420 GR',
+  'VASSOURA BIG SOFT',
+  'VASSOURA PREMIUM',
+  'VASSOURA CANTO',
+  'VASSOURA EXTRA',
+];
+
+const normalize = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toUpperCase();
+
+// Todos os produtos sem imagem
+const pickImage = (name: string): string | null => {
+  return null;
+};
+
+const inferCategory = (name: string): string => {
+  const n = normalize(name);
+  if (n.includes('ALCOOL')) return 'Álcool';
+  if (n.includes('DESINFETANTE')) return 'Desinfetante';
+  if (n.includes('CLORO') || n.includes('AGUA SANITARIA')) return 'Sanitário';
+  if (n.includes('AMACIANTE')) return 'Amaciante';
+  if (n.includes('LAVA LOUCAS') || n.includes('LAVA LOUÇAS')) return 'Lava Louças';
+  if (n.includes('LAVA ROUPAS') || n.includes('LAVA ROUPAZ')) return 'Lava Roupas';
+  if (n.includes('LIMPA') || n.includes('LIMPADOR')) return 'Limpador';
+  if (n.includes('SABONETE')) return 'Sabonete';
+  if (n.includes('SABAO')) return 'Sabão';
+  if (n.includes('ODORIZANTE') || n.includes('DIFUSOR')) return 'Aromas';
+  if (n.includes('SACO DE LIXO')) return 'Descartáveis';
+  if (n.includes('VASSOURA') || n.includes('RODO') || n.includes('PANO')) return 'Acessórios';
+  return 'Outros';
+};
+
+export const initialProducts: Product[] = productNames.map((name, idx) => ({
+  id: idx + 1,
+  name,
+  price: 0,
+  originalPrice: null,
+  rating: 0,
+  reviews: 0,
+  badge: null,
+  category: inferCategory(name),
+  image: pickImage(name),
+  description: '',
+}));
